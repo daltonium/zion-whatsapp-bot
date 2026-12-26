@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "demo_data": true,
+
+  "timings": {
+    "title": "Prayer Timings",
+    "message": "🙏 Join us in prayer and fellowship.",
+    "schedule": [
+      {
+        "name": "Morning Prayer",
+        "days": "Monday to Saturday",
+        "start_time": "06:00",
+        "end_time": "07:00"
+      },
+      {
+        "name": "Evening Prayer",
+        "days": "Monday to Saturday",
+        "start_time": "18:00",
+        "end_time": "19:00"
+      },
+      {
+        "name": "Sunday Worship",
+        "days": "Sunday",
+        "start_time": "09:00",
+        "end_time": "11:00"
+      }
+    ],
+    "timezone": "Asia/Kolkata"
+  },
+
+  "helpline": {
+    "title": "Prayer Helpline",
+    "message": "We are here to pray with you.",
+    "phone": null,
+    "email": null,
+    "availability": "Monday to Saturday, 9 AM to 6 PM"
+  },
+
+  "request": {
+    "title": "Prayer Request",
+    "message": "If you would like someone to pray with you, please reach out to our prayer team.",
+    "instructions": [
+      "Contact the prayer team directly.",
+      "Share only the information you are comfortable providing.",
+      "Please avoid sharing sensitive personal information in this automated chat."
+    ],
+    "phone": null,
+    "request_url": null
+  }
+}

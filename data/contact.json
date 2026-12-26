@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "demo_data": true,
+
+  "organization": {
+    "name": "Zion Seminary",
+    "website": null,
+    "email": null,
+    "phone": null
+  },
+
+  "office": {
+    "title": "Seminary Office",
+    "phone": null,
+    "email": null,
+    "working_days": "Monday to Saturday",
+    "opening_time": "09:00",
+    "closing_time": "17:00"
+  },
+
+  "admission": {
+    "title": "Admission Office",
+    "phone": null,
+    "email": null,
+    "working_days": "Monday to Saturday",
+    "opening_time": "09:00",
+    "closing_time": "17:00",
+    "application_url": null
+  },
+
+  "location": {
+    "name": "Zion Seminary",
+    "address": null,
+    "city": null,
+    "state": null,
+    "country": "India",
+    "pincode": null,
+    "latitude": null,
+    "longitude": null,
+    "google_maps_url": null
+  }
+}

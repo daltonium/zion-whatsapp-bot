@@ -1,0 +1,157 @@
+{
+  "version": "1.0.0",
+  "language": "en",
+  "start_menu": "main_menu",
+
+  "triggers": [
+    "hi",
+    "hello",
+    "hey",
+    "start",
+    "menu",
+    "help",
+    "hi!",
+    "hello!",
+    "praise the lord"
+  ],
+
+  "messages": {
+    "welcome": "🙏 *Welcome to Zion Seminary!*\n\nPraise the Lord!\n\nHow may we assist you today?",
+    "fallback": "Sorry, I couldn't understand your message.\n\nPlease select an available option or type *Hi* to return to the main menu.",
+    "invalid_selection": "This option is unavailable. Please return to the main menu.",
+    "no_courses": "No courses are currently listed for this qualification. Please contact our admission office.",
+    "document_unavailable": "This document is currently unavailable. Please contact our office.",
+    "error": "Something went wrong. Please try again later."
+  },
+
+  "navigation": {
+    "back": "Back",
+    "home": "Main Menu",
+    "next": "Next Page",
+    "previous": "Previous Page",
+    "list_button": "Select Option"
+  },
+
+  "menus": {
+    "main_menu": {
+      "title": "Zion Seminary",
+      "message_key": "welcome",
+      "options": [
+        {
+          "id": "course_details",
+          "title": "Course Details",
+          "action": "menu",
+          "target": "qualification_menu"
+        },
+        {
+          "id": "prayer_details",
+          "title": "Prayer Details",
+          "action": "menu",
+          "target": "prayer_menu"
+        },
+        {
+          "id": "contact_us",
+          "title": "Contact Us",
+          "action": "menu",
+          "target": "contact_menu"
+        }
+      ]
+    },
+
+    "qualification_menu": {
+      "title": "Educational Qualification",
+      "message": "🎓 *Educational Qualification*\n\nPlease select your highest educational qualification.",
+      "parent": "main_menu",
+      "options": [
+        {
+          "id": "below_10th",
+          "title": "Below 10th",
+          "action": "eligible_courses",
+          "target": "below_10th"
+        },
+        {
+          "id": "10th",
+          "title": "10th Completed",
+          "action": "eligible_courses",
+          "target": "10th"
+        },
+        {
+          "id": "12th",
+          "title": "12th Completed",
+          "action": "eligible_courses",
+          "target": "12th"
+        },
+        {
+          "id": "undergraduate",
+          "title": "Undergraduate Degree",
+          "action": "eligible_courses",
+          "target": "undergraduate"
+        },
+        {
+          "id": "postgraduate",
+          "title": "Postgraduate Degree",
+          "action": "eligible_courses",
+          "target": "postgraduate"
+        },
+        {
+          "id": "theology_graduate",
+          "title": "Theology Graduate",
+          "action": "eligible_courses",
+          "target": "theology_graduate"
+        }
+      ]
+    },
+
+    "prayer_menu": {
+      "title": "Prayer Details",
+      "message": "🙏 *Prayer Ministry*\n\nHow can we assist you?",
+      "parent": "main_menu",
+      "options": [
+        {
+          "id": "prayer_timings",
+          "title": "Prayer Timings",
+          "action": "prayer",
+          "target": "timings"
+        },
+        {
+          "id": "prayer_contact",
+          "title": "Prayer Helpline",
+          "action": "prayer",
+          "target": "helpline"
+        },
+        {
+          "id": "prayer_request",
+          "title": "Prayer Request",
+          "action": "prayer",
+          "target": "request"
+        }
+      ]
+    },
+
+    "contact_menu": {
+      "title": "Contact Us",
+      "message": "📞 *Contact Zion Seminary*\n\nSelect an option below.",
+      "parent": "main_menu",
+      "options": [
+        {
+          "id": "office_contact",
+          "title": "Office Contact",
+          "action": "contact",
+          "target": "office"
+        },
+        {
+          "id": "admission_contact",
+          "title": "Admission Office",
+          "action": "contact",
+          "target": "admission"
+        },
+        {
+          "id": "seminary_location",
+          "title": "Our Location",
+          "action": "location",
+          "target": "location"
+        }
+      ]
+    }
+  }
+}

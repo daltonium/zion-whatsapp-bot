@@ -1,0 +1,235 @@
+{
+  "version": "1.0.0",
+  "demo_data": true,
+
+  "eligibility": {
+    "below_10th": [
+      "cbc"
+    ],
+    "10th": [
+      "cbc",
+      "cth",
+      "dth"
+    ],
+    "12th": [
+      "cbc",
+      "cth",
+      "dth",
+      "bth"
+    ],
+    "undergraduate": [
+      "cth",
+      "dth",
+      "bth",
+      "mdiv"
+    ],
+    "postgraduate": [
+      "cth",
+      "dth",
+      "bth",
+      "mdiv"
+    ],
+    "theology_graduate": [
+      "mdiv",
+      "mth"
+    ]
+  },
+
+  "courses": {
+    "cbc": {
+      "name": "Certificate in Biblical Studies",
+      "short_name": "CBC",
+      "menu_title": "Biblical Studies (CBC)",
+      "duration": "6 Months",
+      "eligibility": "Contact admission office",
+      "medium": ["Tamil", "English"],
+      "mode": "Offline",
+      "fees": "Contact admission office",
+      "description": "An introductory programme covering Biblical foundations and Christian living.",
+      "subjects": [
+        "Introduction to the Bible",
+        "Christian Living",
+        "Basic Biblical Studies"
+      ],
+      "admission_requirements": [
+        "Identity proof",
+        "Passport-size photograph",
+        "Application form"
+      ],
+      "prospectus_url": null,
+      "application_url": null,
+      "active": true
+    },
+
+    "cth": {
+      "name": "Certificate in Theology",
+      "short_name": "CTh",
+      "menu_title": "Certificate in Theology",
+      "duration": "1 Year",
+      "eligibility": "10th Completed",
+      "medium": ["Tamil", "English"],
+      "mode": "Offline",
+      "fees": "Contact admission office",
+      "description": "A foundational programme introducing theological education and Christian ministry.",
+      "subjects": [
+        "Old Testament Survey",
+        "New Testament Survey",
+        "Introduction to Theology",
+        "Christian Ministry"
+      ],
+      "admission_requirements": [
+        "Educational certificate",
+        "Identity proof",
+        "Passport-size photograph",
+        "Application form"
+      ],
+      "prospectus_url": null,
+      "application_url": null,
+      "active": true
+    },
+
+    "dth": {
+      "name": "Diploma in Theology",
+      "short_name": "DTh",
+      "menu_title": "Diploma in Theology",
+      "duration": "2 Years",
+      "eligibility": "10th Completed",
+      "medium": ["Tamil", "English"],
+      "mode": "Offline",
+      "fees": "Contact admission office",
+      "description": "A programme covering Biblical knowledge, theology and practical ministry.",
+      "subjects": [
+        "Biblical Interpretation",
+        "Church History",
+        "Christian Theology",
+        "Pastoral Ministry"
+      ],
+      "admission_requirements": [
+        "10th mark sheet",
+        "Identity proof",
+        "Passport-size photograph",
+        "Application form"
+      ],
+      "prospectus_url": null,
+      "application_url": null,
+      "active": true
+    },
+
+    "bth": {
+      "name": "Bachelor of Theology",
+      "short_name": "BTh",
+      "menu_title": "Bachelor of Theology",
+      "duration": "3 Years",
+      "eligibility": "12th Completed",
+      "medium": ["Tamil", "English"],
+      "mode": "Offline",
+      "fees": "Contact admission office",
+      "description": "An undergraduate programme focusing on Biblical studies, theology and pastoral leadership.",
+      "subjects": [
+        "Systematic Theology",
+        "Biblical Languages",
+        "Church History",
+        "Christian Ethics",
+        "Pastoral Care"
+      ],
+      "admission_requirements": [
+        "10th mark sheet",
+        "12th mark sheet",
+        "Transfer certificate",
+        "Identity proof",
+        "Passport-size photograph",
+        "Application form"
+      ],
+      "prospectus_url": null,
+      "application_url": null,
+      "active": true
+    },
+
+    "mdiv": {
+      "name": "Master of Divinity",
+      "short_name": "MDiv",
+      "menu_title": "Master of Divinity",
+      "duration": "3 Years",
+      "eligibility": "Undergraduate Degree",
+      "medium": ["English"],
+      "mode": "Offline",
+      "fees": "Contact admission office",
+      "description": "An advanced theological programme preparing students for ministry and leadership.",
+      "subjects": [
+        "Advanced Theology",
+        "Biblical Exegesis",
+        "Pastoral Counselling",
+        "Leadership",
+        "Missiology"
+      ],
+      "admission_requirements": [
+        "Degree certificate",
+        "Consolidated mark sheet",
+        "Transfer certificate",
+        "Identity proof",
+        "Passport-size photograph",
+        "Application form"
+      ],
+      "prospectus_url": null,
+      "application_url": null,
+      "active": true
+    },
+
+    "mth": {
+      "name": "Master of Theology",
+      "short_name": "MTh",
+      "menu_title": "Master of Theology",
+      "duration": "2 Years",
+      "eligibility": "Recognized Theology Degree",
+      "medium": ["English"],
+      "mode": "Offline",
+      "fees": "Contact admission office",
+      "description": "A postgraduate theological programme focused on advanced study and academic research.",
+      "subjects": [
+        "Research Methodology",
+        "Advanced Biblical Studies",
+        "Specialized Theology",
+        "Dissertation"
+      ],
+      "admission_requirements": [
+        "Theology degree certificate",
+        "Academic transcripts",
+        "Identity proof",
+        "Passport-size photograph",
+        "Application form"
+      ],
+      "prospectus_url": null,
+      "application_url": null,
+      "active": true
+    }
+  },
+
+  "course_actions": [
+    {
+      "id": "admission",
+      "title": "Admission Details",
+      "action": "admission"
+    },
+    {
+      "id": "subjects",
+      "title": "Course Subjects",
+      "action": "subjects"
+    },
+    {
+      "id": "prospectus",
+      "title": "Download Prospectus",
+      "action": "document"
+    },
+    {
+      "id": "apply",
+      "title": "Apply Now",
+      "action": "application"
+    },
+    {
+      "id": "contact",
+      "title": "Contact Office",
+      "action": "contact",
+      "target": "admission"
+    }
+  ]
+}
